@@ -10,7 +10,8 @@
 <meta property="og:description" content="Popcorn and baked snacks for supermarkets and shops across Qatar.">
 <meta property="og:url" content="https://newfairway.com/">
 <meta property="og:image" content="https://newfairway.com/img/share.jpg">
-<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="icon" href="img/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap">
 <style>
 /* One fixed light theme: white, blue #0f66b5, navy #073f73, charcoal, black footer */
@@ -34,7 +35,7 @@ a{color:inherit}button,input{font-family:inherit}:focus-visible{outline:3px soli
 <style>
 header{position:fixed;inset:0 0 auto;z-index:20;color:#fff;display:flex;align-items:center;gap:6px 28px;padding-block:20px!important;transition:padding .3s var(--ease),background .3s,box-shadow .3s}
 header.small,header.lift{padding-block:9px!important;background:var(--deep);box-shadow:0 6px 24px #0004}
-.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;line-height:1.15;text-decoration:none;margin-inline-end:auto}.logo svg{width:46px;height:46px;flex:none}
+.logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;line-height:1.15;text-decoration:none;margin-inline-end:auto}.logo img{width:62px;height:62px;flex:none;border-radius:50%;box-shadow:0 0 0 2px #fff;transition:width .3s var(--ease),height .3s var(--ease)}header.small .logo img{width:50px;height:50px}
 nav{display:flex;gap:4px 26px}nav a{position:relative;font-size:15px;font-weight:500;text-decoration:none;min-height:44px;display:flex;align-items:center;white-space:nowrap}html[lang=en] nav a{text-transform:uppercase}
 nav a::after{content:"";position:absolute;inset:auto 0 6px;height:2px;background:#fff;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}[dir=rtl] nav a::after{transform-origin:right}nav a:hover::after,nav a.now::after{transform:none}
 #lang,#menu{min-height:44px;padding:0 14px;border:1px solid #ffffff73;border-radius:7px;background:none;color:inherit;font-size:15px;font-weight:500;cursor:pointer}#menu{display:none}
@@ -50,10 +51,10 @@ h1{font-size:clamp(36px,5.400vw,68px);font-weight:700;line-height:1.05}html[lang
 .tick span{display:flex;align-items:center;font-size:18px;font-weight:600;line-height:62px;padding-inline:30px}.tick b{display:flex}.tick span::after{content:"";width:8px;height:8px;border-radius:50%;background:#fff;margin-inline-start:60px;margin-inline-end:-30px}
 @keyframes run{to{transform:translateX(-25%)}}@keyframes runr{to{transform:translateX(25%)}}
 @media(max-width:1080px){#menu{display:block}nav{position:absolute;inset:100% 0 auto;background:var(--deep);flex-direction:column;padding:4px 20px 18px;border-top:1px solid #ffffff2e;display:none}nav.open{display:flex;animation:rise .4s var(--ease)}nav a{font-size:17px;min-height:48px}nav a::after{display:none}}
-@media(max-width:480px){.logo{font-size:16px;gap:8px}.logo svg{width:38px;height:38px}header{gap:8px}#lang,#menu{padding:0 11px}.tick span{font-size:16px;line-height:54px}}
+@media(max-width:480px){.logo{font-size:16px;gap:8px}.logo img,header.small .logo img{width:46px;height:46px}header{gap:8px}#lang,#menu{padding:0 11px}.tick span{font-size:16px;line-height:54px}}
 </style>
 <header class="band">
-<a class="logo" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="#fff" stroke="#1f7a35" stroke-width="5"/><path d="M22 70V31h9l15 23V31h9v39h-9L31 47v23zM60 70V31h22v9H69v7h11v8H69v15z" fill="#1f7a35"/></svg><span data-ar="نيو فيرفي تريدينغ">New Fair Way Trading</span></a>
+<a class="logo" href="#top"><img src="img/logo.webp" width="240" height="240" alt=""><span data-ar="نيو فيرفي تريدينغ">New Fair Way Trading</span></a>
 <nav id="nav"><a href="#top" data-ar="الرئيسية">Home</a><a href="#about" data-ar="من نحن">About us</a><a href="#services" data-ar="خدماتنا">Services</a><a href="#range" data-ar="المنتجات">Products</a><a href="#vision" data-ar="رؤيتنا">Vision</a><a href="#contact" data-ar="اتصل بنا">Contact us</a></nav>
 <button id="lang" lang="ar">العربية</button><button id="menu" aria-expanded="false" aria-controls="nav" data-ar="القائمة">Menu</button>
 </header>
@@ -140,12 +141,12 @@ h1{font-size:clamp(36px,5.400vw,68px);font-weight:700;line-height:1.05}html[lang
 
 <style>
 .way{background:var(--tint);overflow:hidden}#road{--p:0;position:relative;margin-top:110px;height:12px;border-radius:6px;background:#cfdeea}#road i{position:absolute;inset:0;border-radius:6px;background:var(--gold);transform:scaleX(var(--p));transform-origin:left}[dir=rtl] #road i{transform-origin:right}
-#truck{position:absolute;bottom:9px;width:120px;inset-inline-start:calc(var(--p)*(100% - 120px))}[dir=rtl] #truck{transform:scaleX(-1)}[dir=rtl] .nf{transform:translateX(61px) scaleX(-1)}
+#truck{position:absolute;bottom:9px;width:120px;inset-inline-start:calc(var(--p)*(100% - 120px))}[dir=rtl] #truck{transform:scaleX(-1)}[dir=rtl] .nf{transform:translateX(77px) scaleX(-1)}
 .way ol{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.way li{opacity:.55;transition:opacity .5s}.way li.lit{opacity:1}.way li p{color:var(--soft);margin-top:8px}
 @media(max-width:760px){.way ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 22px}#truck{width:92px;inset-inline-start:calc(var(--p)*(100% - 92px))}#road{margin-top:84px}}
 </style>
 <div class="band way" id="route"><h2 data-r data-ar="كيف تصل إلى رفوف متجرك">How it reaches your shelf</h2>
-<div id="road"><i></i><svg id="truck" viewBox="0 0 120 64" aria-hidden="true"><path d="M4 6h70v44H4z" fill="#fff" stroke="#073f73" stroke-width="2"/><path d="M4 40h70v10H4z" fill="#0f66b5"/><path class="nf" d="M14 31V14h4l8 11V14h4v17h-4l-8-11v11zM35 31V14h12v4h-8v4h7v4h-7v5z" fill="#0f66b5"/><path d="M76 18h20q4 0 6 4l8 13q6 1 6 6v9H76z" fill="#5ea6de" stroke="#073f73" stroke-width="2"/><path d="M82 23h13l7 12H82z" fill="#cfe9ee"/><g fill="#1d2b3a"><circle cx="22" cy="52" r="9"/><circle cx="96" cy="52" r="9"/></g><g fill="#dfe5e1"><circle cx="22" cy="52" r="4"/><circle cx="96" cy="52" r="4"/></g></svg></div>
+<div id="road"><i></i><svg id="truck" viewBox="0 0 120 64" aria-hidden="true"><path d="M4 6h70v44H4z" fill="#fff" stroke="#073f73" stroke-width="2"/><path d="M4 40h70v10H4z" fill="#0f66b5"/><image class="nf" href="img/logo.webp" x="22" y="7" width="33" height="33"/><path d="M76 18h20q4 0 6 4l8 13q6 1 6 6v9H76z" fill="#5ea6de" stroke="#073f73" stroke-width="2"/><path d="M82 23h13l7 12H82z" fill="#cfe9ee"/><g fill="#1d2b3a"><circle cx="22" cy="52" r="9"/><circle cx="96" cy="52" r="9"/></g><g fill="#dfe5e1"><circle cx="22" cy="52" r="4"/><circle cx="96" cy="52" r="4"/></g></svg></div>
 <ol><li><h3 data-ar="نشتري مباشرة">We buy direct</h3><p data-ar="نشتري منتجات علاء مباشرة من الشركة في عُمان.">Alaa snacks come straight from the company in Oman.</p></li><li><h3 data-ar="نستورد">We import</h3><p data-ar="نتولى الشحن والجمارك إلى قطر.">We handle the freight and customs into Qatar.</p></li><li><h3 data-ar="نخزّن">We store</h3><p data-ar="تُحفظ الكراتين في مستودعنا في حديقة دوحتنا اللوجستية.">Boxes are kept at our warehouse in Dohatna Logistic Park.</p></li><li><h3 data-ar="نوصّل">We deliver</h3><p data-ar="تصل شاحنتنا بالطلب إلى متجرك.">Our truck brings the order to your shop.</p></li></ol></div>
 
 <style>
@@ -166,7 +167,7 @@ footer{background:#000;color:#fff;padding-block:44px!important;display:flex;flex
 <div><dt data-ar="المستودع">Warehouse</dt><dd><span data-ar="حديقة دوحتنا اللوجستية، أم شهرين 1، قطر">Dohatna Logistic Park, Umm Shaharaine 1, Qatar</span><br><a href="https://www.google.com/maps/search/?api=1&query=Dohatna+Logistic+Park+Umm+Shaharaine+Qatar" target="_blank" rel="noopener" data-ar="افتح في خرائط جوجل">Open in Google Maps</a></dd></div>
 </dl></div>
 </main>
-<footer class="band"><a class="logo" href="#top" style="margin:0"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="#fff" stroke="#1f7a35" stroke-width="5"/><path d="M22 70V31h9l15 23V31h9v39h-9L31 47v23zM60 70V31h22v9H69v7h11v8H69v15z" fill="#1f7a35"/></svg><span data-ar="نيو فيرفي تريدينغ">New Fair Way Trading</span></a><span data-ar="© 2026 نيو فيرفي تريدينغ، قطر">© 2026 New Fair Way Trading, Qatar</span></footer>
+<footer class="band"><a class="logo" href="#top" style="margin:0"><img src="img/logo.webp" width="240" height="240" alt=""><span data-ar="نيو فيرفي تريدينغ">New Fair Way Trading</span></a><span data-ar="© 2026 نيو فيرفي تريدينغ، قطر">© 2026 New Fair Way Trading, Qatar</span></footer>
 <script>{
 const $=i=>document.getElementById(i),all=q=>[...document.querySelectorAll(q)];
 // Products: id, group, English, Arabic
